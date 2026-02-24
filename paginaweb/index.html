@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fotografía Digital</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<header class="menu">
+
+    <img src="png.png" class="logo">
+
+    <div class="menu-links" id="menuLinks">
+        <a href="index.html">INICIO</a>
+        <a href="galeria.html">GALERÍA</a>
+        <a href="estilos.html">ESTILOS FOTOGRÁFICOS</a>
+        <a href="herramientas.html">HERRAMIENTAS DIGITALES</a>
+    </div>
+
+    <a class="btn-contacto" href="contactos.html">CONTACTOS</a>
+
+    <!-- HAMBURGUESA -->
+    <div class="hamburguesa" onclick="toggleMenu()">☰</div>
+
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Fotografía <span class="digital">Digital</span> Profesional</h1>
+    </div>
+    <div>
+        <p>
+        La fotografía digital permite capturar momentos únicos con alta calidad,
+        combinando tecnología, creatividad y edición digital para transmitir emociones.
+        </p>
+    </div>
+</section>
+
+<section class="galeria">
+    <div class="foto"><img src="img1.jpg"></div>
+    <div class="foto"><img src="img2.jpg"></div>
+    <div class="foto"><img src="img3.jpg"></div>
+    <div class="foto"><img src="img4.jpg"></div>
+</section>
+
+</div>
+
+<footer class="footer">
+    <p>© 2026 Fotografía Digital – Todos los derechos reservados</p>
+    <div class="redes">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Pinterest</a>
+    </div>
+</footer>
+
+<!-- BOTÓN VOLVER ARRIBA -->
+<button id="btnTop">↑</button>
+
+<script>
+
+/* MENU HAMBURGUESA */
+function toggleMenu(){
+    document.getElementById("menuLinks").classList.toggle("active");
+}
+
+/* BOTÓN VOLVER ARRIBA */
+const btnTop = document.getElementById("btnTop");
+
+window.onscroll = function(){
+    if(document.body.scrollTop > 200 || document.documentElement.scrollTop > 200){
+        btnTop.style.display = "block";
+    } else {
+        btnTop.style.display = "none";
+    }
+};
+
+btnTop.addEventListener("click", function(){
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+</script>
+
+</body>
+</html>

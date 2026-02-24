@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<header class="menu">
+<img src="png.png" class="logo">
+<div class="menu-links" id="menuLinks">
+<a href="index.html">INICIO</a>
+<a href="galeria.html">GALERÍA</a>
+<a href="estilos.html">ESTILOS FOTOGRÁFICOS</a>
+<a href="herramientas.html">HERRAMIENTAS DIGITALES</a>
+</div>
+<a class="btn-contacto" href="contactos.html">CONTACTOS</a>
+<div class="hamburguesa" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="header">
+<h1>Sección <span>Galería</span></h1>
+<p>Explora una selección de fotografías organizadas en un formato limpio y moderno.</p>
+</section>
+
+<section class="galeria">
+<div class="foto"><img src="img5.jpg"></div>
+<div class="foto"><img src="img6.jpg"></div>
+<div class="foto"><img src="img7.jpg"></div>
+<div class="foto"><img src="img8.jpg"></div>
+</section>
+
+</div>
+
+<footer class="footer">
+<p>© 2026 Fotografía Digital – Todos los derechos reservados</p>
+<div class="redes">
+<a href="#">Instagram</a>
+<a href="#">Facebook</a>
+<a href="#">Pinterest</a>
+</div>
+</footer>
+
+<button id="btnTop">↑</button>
+
+<script>
+function toggleMenu(){
+document.getElementById("menuLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
